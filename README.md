@@ -8,7 +8,7 @@ I use sales from March to December 2024 to develop four methods for forecasting 
 
 | **Forecasting method** | **How it works** |
 |---|---|
-| **7-day moving average** | Averages sales from the seven most recent recorded sales days. |
-| **Simple exponential smoothing** | Gives more weight to recent sales. |
-| **Weekday-adjusted moving average** | Adjusts the moving average for weekday patterns, such as higher sales on Fridays. |
-| **Regression** | Uses the day of the week and recent sales to predict demand. |
+| **1. Moving average** | Averages sales from the seven most recent recorded sales days. |
+| **2. Exponential smoothing** | Gives more weight to recent sales. |
+| **3. Seasonal index** | Adjusts the moving average for weekday patterns, such as higher sales on Fridays. |
+| **4. Regression** | Uses the day of the week and recent sales to predict demand. |
