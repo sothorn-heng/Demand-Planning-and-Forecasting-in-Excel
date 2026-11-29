@@ -1,4 +1,4 @@
-# Demand-Planning-and-Forecasting-using-Statistical-Methods-in-Excel
+# Demand Planning and Forecasting using Statistical Methods in Excel
 
 This project uses historical sales from (Dataset source: https://github.com/Anshuman-1106/Coffee-Sales) to answer a purchasing question: 
 
