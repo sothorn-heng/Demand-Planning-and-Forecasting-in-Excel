@@ -4,7 +4,7 @@ This project has not completed, I will come back to this later
 
 This project uses historical sales from (Dataset source: https://github.com/Anshuman-1106/Coffee-Sales) to answer a purchasing question: 
 
-**How much stock should we plan for to meet demand while keeping shortages low?** 
+**How much stock should we plan to meet demand while keeping shortages low?** 
 
 I use sales from March to December 2024 to develop four methods for forecasting total daily drink sales. I test them on the same recorded sales dates from January to March 2025.
 
