@@ -14,3 +14,7 @@ I use sales from March to December 2024 to develop four methods for forecasting 
 | **2. Exponential smoothing** | Gives more weight to recent sales. |
 | **3. Seasonal index** | Adjusts the moving average for weekday patterns, such as higher sales on Fridays. |
 | **4. Regression** | Uses the day of the week and recent sales to predict demand. |
+
+# Study Note
+
+Let $`y_t`$ be the actual sales in period $`t`$, and let $`\hat{y}_{t+1}`$ be the forecast for the next period.
