@@ -39,13 +39,8 @@ $$
 $$
 
 Here, $`y_t`$ is the actual sales count for period $`t`$, and $`\hat{y}_t`$ is the forecast for that period, and $`\hat{y}_{t+1}`$ is the updated forecast for the next period.
-
-- $\alpha$ close to $0$ makes the forecast change slowly because the previous forecast gets most of the weight.
-- $\alpha = 0.5$ gives equal weight to the latest actual sales and the previous forecast.
-- $\alpha$ close to $1$ makes the forecast respond quickly because the latest actual sales get most of the weight.
-- $\alpha = 1$ makes the next forecast equal the latest actual sales count.
-
-I exclude $\alpha = 0$ because it would keep the forecast constant.
+- A small $`\alpha`$ makes the forecast change slowly.
+- A large $`\alpha`$ makes the forecast change quickly.
 
 ### 3. Seasonal Index
 
