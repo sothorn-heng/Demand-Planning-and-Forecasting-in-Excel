@@ -42,7 +42,7 @@ Here, $`y_t`$ is the actual sales count for period $`t`$, and $`\hat{y}_t`$ is t
 - A small $`\alpha`$ makes the forecast change slowly.
 - A large $`\alpha`$ makes the forecast change quickly.
 
-To choose the smoothing factor $`\alpha`$, test several values between 0 and 1, such as $`0.1, 0.2, \ldots, 1.0`$. Compare the one-step-ahead forecasts over the same validation periods and select the $`\alpha`$ with the lowest mean absolute error (MAE).
+To choose the smoothing factor $`\alpha`$, test several values between 0 and 1. Compare the one-step-ahead forecasts over the same validation periods and select the $`\alpha`$ with the lowest **Mean Absolute Error (MAE)**.
 
 ### 3. Seasonal Index
 
