@@ -38,7 +38,7 @@ $$
 \qquad 0 < \alpha \leq 1
 $$
 
-Here, $y_t$ is the actual sales count for period $t$, $\hat{y}_t$ is the forecast for that period, and $\hat{y}_{t+1}$ is the updated forecast for the next period.
+Here, $`y_t`$ is the actual sales count for period $`t`$, and $`\hat{y}_t`$ is the forecast for that period, and $`\hat{y}_{t+1}`$ is the updated forecast for the next period.
 
 - $\alpha$ close to $0$ makes the forecast change slowly because the previous forecast gets most of the weight.
 - $\alpha = 0.5$ gives equal weight to the latest actual sales and the previous forecast.
